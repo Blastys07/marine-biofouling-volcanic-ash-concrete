@@ -263,3 +263,34 @@ vignettes/*.pdf
 
 # R Environment Variables
 .Renviron
+
+# Living Reefs: never commit experimental inputs or outputs
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fasta
+*.fa
+*.fna
+*.qza
+*.qzv
+*.biom
+*.tsv
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.pdf
+*.png
+*.svg
+*.jpg
+*.jpeg
+*.RData
+*.rds
+**/UNUSED*/
+**/input/
+**/output/
+**/results/
+**/metadata/
+**/export*/
+**/figures/
