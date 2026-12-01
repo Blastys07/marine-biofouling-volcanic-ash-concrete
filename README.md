@@ -38,3 +38,7 @@ The scripts require separately authorized analytical inputs. The repository supp
 Please cite the Master's thesis when referring to the workflow, using the final bibliographic details once available. No open-source licence is asserted here. Public visibility does not grant permission to redistribute materials owned by third parties.
 
 [Project documentation](docs/index.md)
+
+## Thesis QR code
+
+[QR generation procedure and verification script](scripts/utilities/README.md). [GitHub Pages](https://blastys07.github.io/marine-biofouling-volcanic-ash-concrete/).
